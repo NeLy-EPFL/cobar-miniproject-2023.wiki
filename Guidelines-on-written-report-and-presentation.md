@@ -1,4 +1,4 @@
-# Guideline on the written report
+# Guidelines on the written report
 **Due date: 23.05.2023 at 23:59**
 
 ## Overview
@@ -47,7 +47,7 @@ The report should include at least all of the following points:
    - Concise – Don’t waste space with unnecessary text. You have 5-10 pages to present your work.
 
 
-# Guideline on the presentation
+# Guidelines on the presentation
 **Presentation date: 30.05.2023 in class; slides must be uploaded by 23:59 on that day**
 
 ## Overview
