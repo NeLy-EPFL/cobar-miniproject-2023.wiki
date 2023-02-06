@@ -14,6 +14,6 @@ Welcome to the wiki for the miniproject! You will find all the information about
   - [[Week 10: Working on project, with minicourse on Central Pattern Generators]] (2 May)
   - [[Week 11: Working on project, with minicourse on Reinforcement Learning]] (9 May)
   - [[Week 12: Working on project, start preparing written report]] (16 May)
-  - [[Week 13: Finalize report and prepare presentations]] (23 May)
-  - [[Week 14: Project presentations]] (30 May)
+  - Week 13: Finalize report and prepare presentations (23 May)
+  - Week 14: Project presentations (30 May)
 - [[Guidelines on written report and presentation]]
