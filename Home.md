@@ -1,4 +1,4 @@
-# BIOENG-456 COBAR Miniproject: How does the fly walk?
+# BIOENG-456 COBAR Miniproject: How do insects walk?
 
 Welcome to the wiki for the miniproject! You will find all the information about the project here:
 - [[Introduction]]
