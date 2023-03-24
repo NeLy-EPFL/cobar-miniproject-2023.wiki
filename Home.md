@@ -3,8 +3,7 @@
 Welcome to the wiki for the miniproject! You will find all the information about the project here:
 - [[Introduction]]
 - Practical tutorials
-  - [[NeuroMechFly environment setup]]
-  - [[Controlling NeuroMechFly in MuJoCo]]
+  - [[Controlling NeuroMechFly in MuJoCo]] (including installation instructions)
   - [[Reinforcement learning with MuJoCo]]
 - Week-by-week activities
   - [[Week 7: Miniproject introduction]] (4 Apr)
