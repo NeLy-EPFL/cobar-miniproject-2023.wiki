@@ -4,9 +4,8 @@ Welcome to the wiki for the miniproject! You will find all the information about
 - [[Introduction]]
 - Practical tutorials
   - [[Controlling NeuroMechFly in MuJoCo]] (including installation instructions)
-  - [[Reinforcement learning with Gym and PyTorch]]
 - Week-by-week activities
-  - Week 7: Miniproject introduction (4 Apr)
+  - [[Week 7: Miniproject introduction]] (4 Apr)
   - _(Spring break)_
   - _(Week 8: Midterm exam)_ (18 Apr)
   - [[Week 9: Getting started, with minicourse on "Cruse Control"]] (25 Apr)
