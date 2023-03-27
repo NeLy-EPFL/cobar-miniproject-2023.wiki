@@ -4,7 +4,7 @@ Welcome to the wiki for the miniproject! You will find all the information about
 - [[Introduction]]
 - Practical tutorials
   - [[Controlling NeuroMechFly in MuJoCo]] (including installation instructions)
-  - [Reinforcement learning with MuJoCo](https://medium.com/analytics-vidhya/introduction-to-reinforcement-learning-rl-in-pytorch-c0862989cc0e) (external resource)
+  - [[Reinforcement learning with Gym and PyTorch]]
 - Week-by-week activities
   - Week 7: Miniproject introduction (4 Apr)
   - _(Spring break)_
