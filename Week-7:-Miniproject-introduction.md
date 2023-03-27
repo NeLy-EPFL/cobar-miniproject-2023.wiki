@@ -1,0 +1,1 @@
+We introduce the miniproject in this week's class. You should read the [[Introduction]] wiki page and try to follow the tutorial on [[Controlling NeuroMechFly in MuJoCo]]. The intro slides can be found [[here]].
