@@ -9,7 +9,8 @@ Logging of installation and running errors
 > xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun at: /Library/Developer/CommandLineTools/usr/bin/xcrun
 
 Solution: install xcode
-How? Run the line '> xcode-select --install'
+How? Run the line 
+> xcode-select --install
 
 2. Permission denied
 Getting the error:
