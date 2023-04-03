@@ -1,0 +1,1 @@
+Logging of installation and running errors
