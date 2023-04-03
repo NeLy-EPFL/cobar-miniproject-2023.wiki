@@ -22,9 +22,9 @@ Recall that this course is titled “Controlling Behavior in Animals and Robots.
 
 ## Miniproject Logistics
 
-**Task:** We will give you three environments (flat terrain, slope, terrain with gaps) in the physics simulator. You can test your controller by having the fly walk in these environemnts.
+**Task:** We will provide you with three environments ('flat', 'gapped', and 'blocks', see [documentation](https://nely-epfl.github.io/flygym/terrain/index.html)) in the physics simulator. You can test your controller by having the fly walk in these environments.
 
-**Groups:** You will work in groups of 4. You can suggest teammates that you want to work with, but we will ultimately assign groups to ensure a balanced background within each group.
+**Groups:** You will work in groups of 3. You can suggest teammates that you want to work with, but we will ultimately assign groups to ensure a balanced background within each group.
 
 **Class organization:** The second half of the course (after the Midterm Exam) is entirely dedicated to this miniproject. Each class (except the last one) will start with a TA presentation on one of the three control strategies introduced above. You will then work in groups to carry out the project.
 
