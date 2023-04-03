@@ -11,7 +11,7 @@ Welcome to the wiki for the miniproject! You will find all the information about
   - Week 7: Miniproject introduction (4 Apr) — walk-through of the introduction and tutorials above
   - _(Spring break)_
   - _(Week 8: Midterm exam)_ (18 Apr)
-  - [[Week 9: Getting started, with minicourse on "Cruse Control"]] (25 Apr)
+  - [[Week 9: Getting started, with minicourse on decentralized control]] (25 Apr)
   - [[Week 10: Working on project, with minicourse on Central Pattern Generators]] (2 May)
   - [[Week 11: Working on project, with minicourse on Reinforcement Learning]] (9 May)
   - [[Week 12: Working on project, start preparing written report]] (16 May)
