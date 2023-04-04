@@ -20,5 +20,5 @@ fatal: Could not read from remote repository.
 and the repository exists.
 
 Solution: 
-Depending on your setup, probably related to the definition of public and private keys. There is a detailed solutions page from GitHub [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+Depending on your setup, probably related to the definition of public and private keys. There is a detailed solutions page from GitHub [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account). There are detailed pages on the left in that page to make sure you have a key, whether it works etc.
 
