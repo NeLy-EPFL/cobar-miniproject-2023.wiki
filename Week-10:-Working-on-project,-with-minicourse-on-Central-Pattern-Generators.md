@@ -18,7 +18,7 @@ The current findings show that CPGs can produce _fictive locomotion_, i.e. activ
 
 An other important mechanism for motor program selection is done through sensory feedback. The activity of CPGs can be triggered and modulated by local sensory inputs. One striking evidence for this is the example of a brainless cat put on a treadmill. In the work of Brown, a cat is held in place on top of a treadmill. If the treadmill runs slowly, the cat starts walking spontaneously. When the treadmill is accelerated, the cat transitions to running. However, the cat is decerebrated, which means that the control of this behaviour is possible through local CPGs and sensory feedback only. The brain is not involved here.
 
-Finally, CPGs can be distributed throughout the spinal cord. For instance in lampreys 
+Finally, CPGs can be distributed throughout the spinal cord. For instance in [lampreys](https://academic.oup.com/icb/article/51/6/869/615711) we observe oscillations in each isolated segment of the spinal cord.
 
 ### Neuronal strucuture
 The simplest neuronal strucuture one could think of for a CPG is made of two neurons that are excited by an input and mutually inhibit each other.
