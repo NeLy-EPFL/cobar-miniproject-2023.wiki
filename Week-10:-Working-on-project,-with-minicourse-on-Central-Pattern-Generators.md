@@ -6,7 +6,7 @@
 
 ## Concept
 
-There is no commonly accepted definition of Central Pattern Generators (CPGs). However a common factor is that CPGs are a set of neurons that receive a constant input and output and oscillatory signal. CPGs are often reffered to in the study of spinal cord, where an input signal from the brain is converted in a rythm used for cyclic motion such as for instance walking, swimming, or flying.
+There is no precise definition of Central Pattern Generators (CPGs). However a common factor is that CPGs are a set of neurons that produce rhythmic outputs in the absence of rhythmic input. CPGs are often reffered to in the study of spinal cord, where an input signal from the brain is converted in a rythm used for cyclic motion such as for instance walking, swimming, or flying.
 
 ### Experimental evidence
 There are multiple reported experiments where an oscillatory activity is measured in the spinal cord while onyl a constant input is given.
@@ -20,8 +20,13 @@ An other important mechanism for motor program selection is done through sensory
 
 Finally, CPGs can be distributed throughout the spinal cord. For instance in [lampreys](https://academic.oup.com/icb/article/51/6/869/615711) we observe oscillations in each isolated segment of the spinal cord.
 
-### Neuronal strucuture
-The simplest neuronal strucuture one could think of for a CPG is made of two neurons that are excited by an input and mutually inhibit each other.
+### Neuronal structure
+The simplest neuronal structure one could think of for a CPG is made of two neurons that are excited by an input and mutually inhibit each other. More generally speaking, loops in the neural wiring are good candidates for CPGs. However, neural graphs tend to display high levels of recurrence in their wiring, which means that oscillations could also emerge in a more distributed fashion.
+
+### Use in numerical models
+The concept of CPGs is used in a more abstract manner to refer to the generation of oscillations by the nervous system, independently of the precise mechanisms. One good example of such an abstraction appears in the paper from [Ijspeert](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/240509/Ijspeert2007.pdf) et al. In this paper the spinal cord of a salamander is modeled by multiple interacting CPGs controlled by the descending input from the brain. Such a simple models allows already to elicit interesting locomotion gaits, inclusing swimming and walking. 
+![image](https://user-images.githubusercontent.com/90772138/229780586-ebf987cc-b26e-4a8d-aabf-6875f052a52a.png)
+CPGs can be used at different levels of abstraction ; both to simulate entire portions of the body, or to control the contraction of flexors and extensors.
 
 ### In _Drosophila Melanogaster_
-There is currently no known 
+There is currently no known specific set of neurons that could be defined as a CPG, although it is active field of research. 
