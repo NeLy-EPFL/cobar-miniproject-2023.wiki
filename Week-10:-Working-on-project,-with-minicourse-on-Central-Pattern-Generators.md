@@ -23,17 +23,21 @@ Finally, CPGs can be distributed throughout the spinal cord. For instance in [la
 ### Neuronal structure
 The simplest neuronal structure one could think of for a CPG is made of two neurons that are excited by an input and mutually inhibit each other. More generally speaking, loops in the neural wiring are good candidates for CPGs. However, neural graphs tend to display high levels of recurrence in their wiring, which means that oscillations could also emerge in a more distributed fashion.
 In the particular case of leeches some neuronal circuits have been identified as CPGs explicitely. One example of such a circuit from [Stent et al. (1978)](https://www.science.org/doi/10.1126/science.663615) is shown below.
+
 <img width="389" alt="image" src="https://user-images.githubusercontent.com/90772138/229785763-e71bd441-7341-4e95-bcdb-6e47438e242f.png">
 
 
 ### Use in numerical models
 The concept of CPGs is used in a more abstract manner to refer to the generation of oscillations by the nervous system, independently of the precise mechanisms. One good example of such an abstraction appears in the paper from [Ijspeert et al. (2007)](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/240509/Ijspeert2007.pdf). In this paper the spinal cord of a salamander is modeled by multiple interacting CPGs controlled by the descending input from the brain. Such a simple models allows already to elicit interesting locomotion gaits, including swimming and walking. 
-<img width="389" alt="image" src="https://user-images.githubusercontent.com/90772138/229780586-ebf987cc-b26e-4a8d-aabf-6875f052a52a.png">
 CPGs can be used at different levels of abstraction ; both to simulate entire portions of the body, or to control the contraction of flexors and extensors.
+
+<img width="389" alt="image" src="https://user-images.githubusercontent.com/90772138/229780586-ebf987cc-b26e-4a8d-aabf-6875f052a52a.png">
+
 
 ### In _Drosophila Melanogaster_
 There is currently no known specific set of neurons that could be defined as a CPG, although it is active field of research. 
 One numerical use of CPGs in _Drosophila_ is in the directly relevant paper from [Lobato-Rios et al. (2022)](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1460-9568.2000.00301.x) presenting _NeuroMechFly_. In this model that you use for the course the neural controller is initially defined as a set of CPGs, one for each joint of each leg.
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/90772138/229788353-8c00bae9-d7b7-4ccd-912b-6315d98ea13a.png">
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/90772138/229788353-8c00bae9-d7b7-4ccd-912b-6315d98ea13a.png">
 
 
