@@ -20,5 +20,5 @@ fatal: Could not read from remote repository.
 and the repository exists.
 
 Solution: 
-Depending on your setup, probably related to the definition of public and private keys. There is a detailed solutions page from GitHub [here](https://docs.github.com/en/authentication/troubleshooting-ssh/error-permission-denied-publickey.html)
+Depending on your setup, probably related to the definition of public and private keys. There is a detailed solutions page from GitHub [here](https://docs.github.com/en/authentication/troubleshooting-ssh/error-permission-denied-publickey)
 
