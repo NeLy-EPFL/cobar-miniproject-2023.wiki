@@ -1,0 +1,3 @@
+# Required reading:
+- [Lobato-Rios](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/241288/lobato-rios_neuromechfly.pdf) et al (2022) "NeuroMechFly, a neuromechanical model of adult Drosophila melanogaster"
+[Cruse](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/241288/cruse-insect_walking.pdf) et al (2007) "Insect walking is based on a decentralized architecture revealing a simple and robust controller"
