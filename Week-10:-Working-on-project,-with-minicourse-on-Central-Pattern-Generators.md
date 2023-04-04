@@ -30,7 +30,7 @@ In the particular case of leeches some neuronal circuits have been identified as
 
 
 ## Use in numerical models
-The concept of CPGs is used in a more abstract manner to refer to the generation of oscillations by the nervous system, independently of the precise mechanisms. One good example of such an abstraction appears in the paper from [Ijspeert et al. (2007)](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/240509/Ijspeert2007.pdf). In this paper the spinal cord of a salamander is modeled by multiple interacting CPGs controlled by the descending input from the brain. Such a simple models allows already to elicit interesting locomotion gaits, including swimming and walking. 
+The concept of CPGs is used in a more abstract manner to refer to the generation of oscillations by the nervous system, independently of the precise mechanisms. One good example of such an abstraction appears in the paper from [Ijspeert et al. (2007)](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/240509/Ijspeert2007.pdf). In this paper the spinal cord of a salamander is modeled by multiple interacting CPGs controlled by the descending input from the brain. Such a simple model allows already to elicit interesting locomotion gaits, including swimming and walking. 
 CPGs can be used at different levels of abstraction ; both to simulate entire portions of the body, or to control the contraction of flexors and extensors.
 
 <img width="389" alt="image" src="https://user-images.githubusercontent.com/90772138/229780586-ebf987cc-b26e-4a8d-aabf-6875f052a52a.png">
