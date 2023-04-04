@@ -27,9 +27,14 @@ In the particular case of leeches some neuronal circuits have been identified as
 
 
 ### Use in numerical models
-The concept of CPGs is used in a more abstract manner to refer to the generation of oscillations by the nervous system, independently of the precise mechanisms. One good example of such an abstraction appears in the paper from [Ijspeert et al. (2007)](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/240509/Ijspeert2007.pdf). In this paper the spinal cord of a salamander is modeled by multiple interacting CPGs controlled by the descending input from the brain. Such a simple models allows already to elicit interesting locomotion gaits, inclusing swimming and walking. 
+The concept of CPGs is used in a more abstract manner to refer to the generation of oscillations by the nervous system, independently of the precise mechanisms. One good example of such an abstraction appears in the paper from [Ijspeert et al. (2007)](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/240509/Ijspeert2007.pdf). In this paper the spinal cord of a salamander is modeled by multiple interacting CPGs controlled by the descending input from the brain. Such a simple models allows already to elicit interesting locomotion gaits, including swimming and walking. 
+
 ![image](https://user-images.githubusercontent.com/90772138/229780586-ebf987cc-b26e-4a8d-aabf-6875f052a52a.png)
 CPGs can be used at different levels of abstraction ; both to simulate entire portions of the body, or to control the contraction of flexors and extensors.
 
 ### In _Drosophila Melanogaster_
 There is currently no known specific set of neurons that could be defined as a CPG, although it is active field of research. 
+One numerical use of CPGs in _Drosophila_ is in the directly relevant paper from [Lobato-Rios et al. (2022)](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1460-9568.2000.00301.x) presenting _NeuroMechFly_. In this model that you use for the course the neural controller is initially defined as a set of CPGs, one for each joint of each leg.
+![image](https://user-images.githubusercontent.com/90772138/229788353-8c00bae9-d7b7-4ccd-912b-6315d98ea13a.png)
+
+
