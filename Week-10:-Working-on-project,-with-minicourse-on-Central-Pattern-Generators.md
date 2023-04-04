@@ -5,3 +5,13 @@
 - [Ijspeert](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/240509/Ijspeert2007.pdf) et al (2007) "From Swimming to Walking with a Salamander Robot Driven by a Spinal Cord Model"
 
 ## Concept
+
+There is no commonly accepted definition of Central Pattern Generators (CPGs). However a common factor is that CPGs are a set of neurons that receive a constant input and output and oscillatory signal. CPGs are often reffered to in the study of spinal cord, where an input signal from the brain is converted in a rythm used for cyclic motion such as for instance walking, swimming, or flying.
+
+### Experimental evidence
+There are multiple reported experiments where an oscillatory activity is measured in the spinal cord while onyl a constant input is given.
+For instance, the isolated spinal cord of salamanders exhibit rythmic motor patterns when the whole circuit is stimulated chemically [(Delvolve et al., J. Neurophysiology, 1999)](https://journals.physiology.org/doi/full/10.1152/jn.1999.82.2.1074). Similarly, lampreys are reported to swim in response to the electrical stimulation of the mesencephalic locomotor region in the brain [(Sirota et al, EJN, 2008)](mesencephalic locomotor region). 
+
+The current findings show that CPGs can produce _fictive locomotion_, i.e. activity close to intact locomotion in the isolated preparations. CPGs can be activated by electrical signals seen as inputs to the locomotor system. Interestingly the motor patterns obtained can be different depending on the strength on the inputs. One example is found in cats, that can transition from walking to trotting and then gallop as the intensity of the electric stimulation is ramped up (Shik et al., 1966). Changing the drive to the CPGs is thus a way to control behaviour and select the desired motor program.
+
+An other important mechanism for motor program selection is done through sensory feedback. The activity of CPGs can be triggered and modulated by local sensory inputs. One striking evidence for this is the example of a brainless cat put on a treadmill. 
