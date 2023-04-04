@@ -8,6 +8,8 @@
 
 There is no precise definition of Central Pattern Generators (CPGs). However a common factor is that CPGs are a set of neurons that produce rhythmic outputs in the absence of rhythmic input. CPGs are often reffered to in the study of spinal cord, where an input signal from the brain is converted in a rythm used for cyclic motion such as for instance walking, swimming, or flying.
 
+It is hypothesised that the importance of CPGs over the explicit control by the brain increases when the stability of the locomotion decreases. A directly related open question is whether there are CPGs in humans (unstable locomotion). 
+
 ## Experimental evidence
 There are multiple reported experiments where an oscillatory activity is measured in the spinal cord while onyl a constant input is given.
 For instance, the isolated spinal cord of salamanders exhibit rythmic motor patterns when the whole circuit is stimulated chemically [(Delvolve et al., J. Neurophysiology, 1999)](https://journals.physiology.org/doi/full/10.1152/jn.1999.82.2.1074), figure below. Similarly, lampreys are reported to swim in response to the electrical stimulation of the mesencephalic locomotor region in the brain [(Sirota et al, EJN, 2008)](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1460-9568.2000.00301.x). 
