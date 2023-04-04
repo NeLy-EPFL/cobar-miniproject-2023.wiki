@@ -6,7 +6,7 @@ Gym and the `flygym` Gym environment should already be installed if you followed
 
 To install PyTorch locally, you can follow the instructions [here](https://pytorch.org/get-started/locally/). To install it on Google Colab, simply run the following add the following code block in the beginning and run it:
 ```
-!pip install torch trochvision
+!pip install torch torchvision
 ```
 
 This syntax can also be used to install any other library that you may wish to use.
