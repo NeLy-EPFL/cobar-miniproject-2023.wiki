@@ -6,13 +6,13 @@
 
 ## Concept
 
-There is no precise definition of Central Pattern Generators (CPGs). However a common factor is that CPGs are a set of neurons that produce rhythmic outputs in the absence of rhythmic input. CPGs are often reffered to in the study of spinal cord, where an input signal from the brain is converted in a rythm used for cyclic motion such as for instance walking, swimming, or flying.
+There is no precise definition of Central Pattern Generators (CPGs). However a common factor is that CPGs are a set of neurons that produce rhythmic outputs in the absence of rhythmic input. CPGs are often referred to in the study of spinal cord, where an input signal from the brain is converted in a rythm used for cyclic motion such as for instance walking, swimming, or flying.
 
 It is hypothesised that the importance of CPGs over the explicit control by the brain increases when the stability of the locomotion decreases. A directly related open question is whether there are CPGs in humans (unstable locomotion). 
 
 ## Experimental evidence
-There are multiple reported experiments where an oscillatory activity is measured in the spinal cord while onyl a constant input is given.
-For instance, the isolated spinal cord of salamanders exhibit rythmic motor patterns when the whole circuit is stimulated chemically [(Delvolve et al., J. Neurophysiology, 1999)](https://journals.physiology.org/doi/full/10.1152/jn.1999.82.2.1074), figure below. Similarly, lampreys are reported to swim in response to the electrical stimulation of the mesencephalic locomotor region in the brain [(Sirota et al, EJN, 2008)](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1460-9568.2000.00301.x). 
+There are multiple reported experiments where an oscillatory activity is measured in the spinal cord while only a constant input is given.
+For instance, the isolated spinal cord of salamanders exhibits rythmic motor patterns when the whole circuit is stimulated chemically [(Delvolve et al., J. Neurophysiology, 1999)](https://journals.physiology.org/doi/full/10.1152/jn.1999.82.2.1074), figure below. Similarly, lampreys are reported to swim in response to the electrical stimulation of the mesencephalic locomotor region in the brain [(Sirota et al, EJN, 2008)](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1460-9568.2000.00301.x). 
 
 ![image](https://user-images.githubusercontent.com/90772138/229758819-ab948e1b-72d9-4cfa-a805-7f2ecf5c1ea2.png)
 
@@ -37,7 +37,7 @@ CPGs can be used at different levels of abstraction ; both to simulate entire po
 
 
 ## In _Drosophila Melanogaster_
-There is currently no known specific set of neurons that could be defined as a CPG, although it is active field of research. 
+There is currently no known specific set of neurons that could be defined as a CPG, although it is an active field of research. 
 One numerical use of CPGs in _Drosophila_ is in the directly relevant paper from [Lobato-Rios et al. (2022)](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1460-9568.2000.00301.x) presenting _NeuroMechFly_. In this model that you use for the course the neural controller is initially defined as a set of CPGs, one for each joint of each leg.
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/90772138/229788353-8c00bae9-d7b7-4ccd-912b-6315d98ea13a.png">
