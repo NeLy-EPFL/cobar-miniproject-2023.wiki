@@ -34,6 +34,6 @@ CPGs can be used at different levels of abstraction ; both to simulate entire po
 ### In _Drosophila Melanogaster_
 There is currently no known specific set of neurons that could be defined as a CPG, although it is active field of research. 
 One numerical use of CPGs in _Drosophila_ is in the directly relevant paper from [Lobato-Rios et al. (2022)](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1460-9568.2000.00301.x) presenting _NeuroMechFly_. In this model that you use for the course the neural controller is initially defined as a set of CPGs, one for each joint of each leg.
-<img width="389" alt="image" src="https://user-images.githubusercontent.com/90772138/229788353-8c00bae9-d7b7-4ccd-912b-6315d98ea13a.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/90772138/229788353-8c00bae9-d7b7-4ccd-912b-6315d98ea13a.png">
 
 
