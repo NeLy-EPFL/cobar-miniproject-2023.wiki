@@ -5,9 +5,10 @@ Welcome to the wiki for the miniproject! You will find all the information about
 - Practical tutorials
   - [Overview of the NeuroMechFly model](https://nely-epfl.github.io/flygym/neuromechfly.html)
   - [Installing the FlyGym environment](https://nely-epfl.github.io/flygym/installation.html)
-    - For our course, it should be sufficient to [develop with Google Colab](https://nely-epfl.github.io/flygym/installation.html#google-colab-for-mujoco-version). If you prefer developing on your own machine, follow the local installation instruction for MuJoCo
+    - For our course, it should be sufficient to [develop with Google Colab](https://nely-epfl.github.io/flygym/installation.html#google-colab-for-mujoco-version).
+    - If you prefer developing on your own machine, follow the local installation instruction for MuJoCo
   - [General information on interacting with the Gym environment](https://nely-epfl.github.io/flygym/environments/index.html)
-  - [Specifics with the MuJoCo version](https://nely-epfl.github.io/flygym/environments/mujoco.html), including a [demo notebook](https://colab.research.google.com/github/NeLy-EPFL/flygym/blob/main/notebooks/flygym_mujoco_tutorial.ipynb)
+  - [Specifics with the MuJoCo version](https://nely-epfl.github.io/flygym/environments/mujoco.html), including tutorial notebooks on that page
   - [[Troubleshooting]]
 - Week-by-week activities
   - Week 7: Miniproject introduction (4 Apr) — walk-through of the introduction and tutorials above
@@ -16,7 +17,14 @@ Welcome to the wiki for the miniproject! You will find all the information about
   - [[Week 9: Getting started, with minicourse on decentralized control]] (25 Apr)
   - [[Week 10: Working on project, with minicourse on Central Pattern Generators]] (2 May)
   - [[Week 11: Working on project, with minicourse on Reinforcement Learning]] (9 May)
-  - [[Week 12: Working on project, start preparing written report]] (16 May)
+  - Week 12: Working on project, start preparing written report (16 May)
   - Week 13: Finalize report and prepare presentations (23 May)
   - Week 14: Project presentations (30 May)
-- [[Guidelines on written report and presentation]]
+- Report and presentation
+  - [[Questions to address in the report]]
+  - [[Guidelines on written report and presentation]]
+- Deadlines:
+  - The written report is due on 23.05.2023 at 23:59.
+  - The code is due on 29.05.2023 at 23:59.
+  - The presentation will take place on 30.05.2023 in the class.
+  - The presentation slides must be uploaded by 30.05.2023 at 23:59.
