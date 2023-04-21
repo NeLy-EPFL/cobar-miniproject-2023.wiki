@@ -226,7 +226,7 @@ For this mini-project, we’d like to delve deeper into hands-on work, explorato
 1. For each of the three control principles we have explored thus far, explain its advantages and drawbacks compared with the other control principles.
 2. Speed and stability metrics
     1. Explore speed (in terms of distance traveled in 1 second) and stability metrics for each of the three controller approaches. Which controller, optimized for speed or stability, is the most efficient for locomotion over simple terrain?
-    2. Which controller, optimized for speed or stability, is the most robust (unlikely to fail) for locomotion over complex terrain?
+    2. Which controller, optimized for speed or stability, is the most robust (unlikely to fail) for locomotion over complex (gapped, blocks) terrain?
 3. Additional metrics
     1. The distance traveled in 1 second (i.e., speed) and stability are only two metrics for evaluating a controller. For real animals, what other behavioral attributes might evolution be selecting for?
     2. Propose three other metrics beyond speed and stability, explain your rationale.
