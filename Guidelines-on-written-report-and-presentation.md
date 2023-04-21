@@ -27,7 +27,7 @@ The report should follow the organization below. **It must address all questions
    - Each figure should have a nearby, clear Figure Legend.
 7. Discussion (~1 page)
    - Which conclusions are supported by your results? 
-   - **BE SURE TO ADDRESS ALL QUESTIONS IN THE "QUESTIONS TO CONSIDER" ELEMENT OF EACH WEEK'S ACTIVITIES.**
+   - **BE SURE TO ADDRESS ALL QUESTIONS IN THE [[Questions to address]].**
    - How would you have done the experiment differently if you could have collected the data? 
    - Which experiments would you propose for future experiments to follow up on your analysis?
 8. References
