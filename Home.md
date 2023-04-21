@@ -21,7 +21,7 @@ Welcome to the wiki for the miniproject! You will find all the information about
   - Week 13: Finalize report and prepare presentations (23 May)
   - Week 14: Project presentations (30 May)
 - Report and presentation
-  - [[Questions to address in the report]]
+  - [[Questions to address]]
   - [[Guidelines on written report and presentation]]
 - Deadlines:
   - The written report is due on 23.05.2023 at 23:59.
