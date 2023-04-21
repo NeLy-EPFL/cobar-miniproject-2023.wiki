@@ -7,7 +7,7 @@ For your mini-project, our goal is to give you some hands-on experience delving 
 Your final report is due on the due date by midnight that evening, please submit the text (no page limit, including references) as an Adobe Acrobat pdf (*.pdf) on the Moodle link. Please also submit all of your data and code by emailing us a link to a Dropbox/EPFL SwitchDrive account. Each group member will be expected to contribute to the experiments, data analysis, and report writing. The final report grade will be shared by all group members.
 
 ## Organization
-The report should include at least all of the following points:
+The report should follow the organization below. **It must address all questions on the [[Questions to address]] page**, but you are encouraged to have original points of discussion too.
 
 1. Title (1 page) - 
    - Title of the report, group member names, and date. 
@@ -54,7 +54,7 @@ The report should include at least all of the following points:
 For your mini-project presentation, our goal is to allow you to share your new data analyses with your colleagues! Please prepare a series of slides on Powerpoint (\*.pptx), Keynote (\*.key), or PDF (\*.pdf). Using a PDF is discouraged if there are videos which are important for understanding your result. **These slides must be submitted — using a Moodle link — on the date of the presentation.** Each group member will be expected to contribute to developing the slides, giving the presentation, and leading the discussion. The presentation grade will be shared by all group members.
 
 ## Organization
-You may want to discuss some of the ‘questions to consider’ but not all. The slides should include at least all of the following points:
+You may want to discuss some of the [[Questions to address]] but not all. The slides should include at least all of the following points and **videos of behaviors driven by your four controllers** (decentralized, centralized, RL controller, hybrid controller):
 
 **8-10 minutes of presentation:**
 
