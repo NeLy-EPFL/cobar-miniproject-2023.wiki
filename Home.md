@@ -14,9 +14,9 @@ Welcome to the wiki for the miniproject! You will find all the information about
   - Week 7: Miniproject introduction (4 Apr) — walk-through of the introduction and tutorials above
   - _(Spring break)_
   - _(Week 8: Midterm exam)_ (18 Apr)
-  - [[Week 9: Getting started, with tutorial on decentralized control]] (25 Apr)
-  - [[Week 10: Working on project, with tutorial on Central Pattern Generators]] (2 May)
-  - [[Week 11: Working on project, with tutorial on Reinforcement Learning]] (9 May)
+  - Week 9: Getting started, with tutorial on [[Decentralized Control]] (25 Apr)
+  - Week 10: Working on project, with tutorial on [[Central Pattern Generators]] and [[Reinforcement Learning]] (2 May)
+  - Week 11: Working on project, build your own hybrid controller (9 May)
   - Week 12: Working on project, start preparing written report (16 May)
   - Week 13: Finalize report and prepare presentations (23 May)
   - Week 14: Project presentations (30 May)
