@@ -13,7 +13,9 @@ This week we will learn how a very simple biologically inspired controller can s
 ## Experimental evidences
 
 ## Advantages
+
 ### In biological agents
+
 ### In robots
 
 ## Neural substrate
