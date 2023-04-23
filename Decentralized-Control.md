@@ -7,6 +7,7 @@ This week we will learn how a very simple biologically inspired controller can s
 - [Neveln](https://www.nature.com/articles/s41467-019-11613-y) et al (2019) "Information-based centralization of locomotion in animals and robots." Nature Communications
 
 # Decentralised control:
+
 ## Concept
 
 ## Experimental evidences
