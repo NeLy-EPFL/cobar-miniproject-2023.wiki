@@ -11,7 +11,7 @@ This week we will learn how a very simple biologically inspired controller can s
 ## Concept
 
 ## Experimental evidences
-
+-
 ## Advantages
 
 ### In biological agents
