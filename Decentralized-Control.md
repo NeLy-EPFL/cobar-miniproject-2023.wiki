@@ -55,7 +55,7 @@ However, reflex arcs, as well as motor neuron pools (sets of interneurons pre-pr
 [Passive walkers](https://users.dimi.uniud.it/~antonio.dangelo/Robotica/2019/helper/leggedRobot/McGeer-Passive_dynamic_walking.pdf) are robots that do not have active actuation. When placed on a downhill slope, the influence of gravity causes them to fall, resulting in forward locomotion. In [more recent robots](https://www.science.org/doi/10.1126/science.1107799#FIG1), a small amount of actuation can replace the downhill slope, enabling the robot to walk on flat terrain. Mechanical coupling is considered a centralizing mechanism.
 
 <p align="center">
-<img align="center" width="800" src="https://www.science.org/cms/10.1126/science.1107799/asset/b21cfbba-d180-40d9-8eb6-547659f86084/assets/graphic/307_1082_f1.jpeg">
+<img align="center" width="500" src="https://www.science.org/cms/10.1126/science.1107799/asset/b21cfbba-d180-40d9-8eb6-547659f86084/assets/graphic/307_1082_f1.jpeg">
 <br><b>Figure 2 - A set of passive walkers</b>
 </p>
 
