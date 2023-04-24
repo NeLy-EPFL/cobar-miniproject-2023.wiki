@@ -7,7 +7,8 @@ Main resource for this Introduction:
 
 ## Recommended reading:
 [Neveln](https://www.nature.com/articles/s41467-019-11613-y) et al (2019) "Information-based centralization of locomotion in animals and robots." Nature Communications
-Decentralized control:
+
+# Introduction to decentralised control:
 
 To approach the complex subject of decentralized vs centralized control, we will go through a series of examples and define their level of centralization/decentralization. In the end, we will review the concept through an interesting formalism taken from information theory.
 
