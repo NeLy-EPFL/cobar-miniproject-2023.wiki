@@ -1,22 +1,21 @@
 This week, we will learn how a simple biologically inspired controller can support locomotion. The readings will guide you through the basic concepts of decentralized control. In class, we will provide a short introduction to these concepts. Exercises using the Neuromechanical model introduced in the readings will reinforce the concept of decentralized control.
 
-## Required reading:
-
+## Required reading
 [Cruse](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/241288/cruse-insect_walking.pdf) et al (2007) "Insect walking is based on a decentralized architecture revealing a simple and robust controller"
 Main resource for this Introduction:
 
-## Recommended reading:
+## Recommended reading
 [Neveln](https://www.nature.com/articles/s41467-019-11613-y) et al (2019) "Information-based centralization of locomotion in animals and robots." Nature Communications
 
-# Introduction to decentralised control:
+# Introduction to decentralised control
 
 To approach the complex subject of decentralized vs centralized control, we will go through a series of examples and define their level of centralization/decentralization. In the end, we will review the concept through an interesting formalism taken from information theory.
 
-## Centralized/Decentralized control in biological agents:
+## Centralized/Decentralized control in biological agents
 
 Throughout evolution, vertebrates and invertebrates have been selected for different strategies for locomotion. Depending on the terrain, behavior, and appendices of the organism, decentralized or centralized approaches were favored.
 
-### Stick insect locomotion and Cruse rules:
+### Stick insect locomotion and Cruse rules
 "[*Carausius morosus*](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/carausius-morosus) has adapted for walking in complex, unpredictable environments, with emphasis on precise leg placement rather than speed [A.Ayali et al](https://www.sciencedirect.com/science/article/pii/S2214574515001194?casa_token=eAyaEt2syeEAAAAA:0pvpXSf-DDiSDOfFoIdo9-roJJRgdlAgqFfbI2XO3FEQv2IXKtN7U-LmUCAxW9_xKYvga-gts6w)".
 
 
@@ -37,7 +36,7 @@ H. Cruse was able to build a robust controller called [Walknet](https://link.spr
 <br><b>Fig. 1 - Separated legs oscillate at a lower frequency when on a slower treadmill but remain coordinated</b>
 </p>
 
-### Cockroach locomotion:
+### Cockroach locomotion
 "The [American cockroach](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/cockroach), [*Periplaneta americana*](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/periplaneta-americana), is adept at rapid running on planar surfaces (the floor of the tropical rainforest or that of your kitchen), regardless of details of the terrain [A. Ayali et al.](https://www.sciencedirect.com/science/article/pii/S2214574515001194?casa_token=eAyaEt2syeEAAAAA:0pvpXSf-DDiSDOfFoIdo9-roJJRgdlAgqFfbI2XO3FEQv2IXKtN7U-LmUCAxW9_xKYvga-gts6w)". 
 
 
@@ -60,13 +59,13 @@ However, reflex arcs, as well as motor neuron pools (sets of interneurons pre-pr
 <br><b>Figure 2 - A set of passive walkers</b>
 </p>
 
-### Swarm of robots:
+### Swarm of robots
 In [swarm robotics](https://link.springer.com/article/10.1007/s11721-012-0075-2) (and as seen during the course), complex collective behaviours can emerge from a set of local rules. In this case, individual robots have no information about the global state of the swarm but can sense the local state of the swarm. Based on this local information, the robot can determine its future action. At the global level, this leads to a set of individual actions that appear to be cooperative in order to accomplish a given task. Swarm robotics is an example of a decentralized principle.
 
-### Coupled oscillators:
+### Coupled oscillators
 Coupled oscillators are characterized by their intrinsic frequency and coupling strengths. Viewing coupled oscillators from a centralization perspective is interesting. Their position on the centralized/decentralized spectrum depends on the strength of the coupling. In cases where the coupling is weak and local, they can be considered as a more decentralized architecture. In cases where the coupling is strong and global, they are considered to be a centralized system. The transition from one to another can be described as the moment when global influences outweigh local influences.
 
-## Concept:
+## Concept and formalism
 
 As we have seen through the previous examples, the concept of centralization is not as straightforward as expected. There are many misleading shortcuts that should not be taken. To address this issue, a very useful formalism and measure of centralization has been developed through information theory.
 
