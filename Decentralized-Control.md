@@ -69,18 +69,18 @@ As we have seen through the previous examples, the concept of centralization is 
 
 ## Advantages of decentralised control:
 
-- Robustness/Redundancy (against alteration of a single component)
-- Adaptability/Flexibility (each component can adapt to accommodate difficult situations)
-- Scalability (More components can be added)
-- Relief of the central system (decentralised controllers are only subject to modulation by the centralised system and thus spare some resources and tasks from the central system)
-- Modulability (multiple locations of modulation can lead to a variety of behaviours)
+- Robustness/Redundancy: Decentralised control provides redundancy, which makes the system more robust against alteration of a single component.
+- Adaptability/Flexibility: Each component can adapt to accommodate difficult situations, making decentralised control more adaptable and flexible.
+- Scalability: Decentralised control allows for more components to be added, which makes the system more scalable.
+- Relief of the central system: Decentralised controllers are only subject to modulation by the centralised system and thus spare some resources and tasks from the central system, which provides relief to the central system.
+- Modularity: Multiple locations of modulation can lead to a variety of behaviours, making decentralised control more modular.
 
 ## Disadvantages of decentralised control:
 
-- Might be slower
-- Might be harder to implement
-- Might be less coordinated
-- No global optimization
+- Slower: Decentralised control might be slower than centralised control due to the increased communication overhead and computation time required to make decisions.
+- Harder to implement: Decentralised control might be harder to implement than centralised control due to the increased complexity of the system and the need for coordination between components.
+- Less coordinated: Decentralised control might be less coordinated than centralised control due to the lack of a central decision maker.
+- No global optimisation: Decentralised control does not provide global optimization, which might result in suboptimal performance compared to centralised control.
 
 # Tutorial on Decentralised Control for Locomotion
 
