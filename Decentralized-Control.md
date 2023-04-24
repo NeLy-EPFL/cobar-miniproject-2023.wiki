@@ -71,7 +71,7 @@ As we have seen through the previous examples, the concept of centralization is 
 
 - Robustness/Redundancy: Decentralised control provides redundancy, which makes the system more robust against alteration of a single component.
 - Adaptability/Flexibility: Each component can adapt to accommodate difficult situations, making decentralised control more adaptable and flexible.
-- Scalability: Decentralised control allows for more components to be added, which makes the system more scalable.
+- Scalability: Decentralized control allows for greater flexibility in system design and operation because it allows for local adaptation to changing environmental conditions or task demands. This makes it particularly useful for complex systems that operate in dynamic environments.
 - Relief of the central system: Decentralised controllers are only subject to modulation by the centralised system and thus spare some resources and tasks from the central system, which provides relief to the central system.
 - Modularity: Multiple locations of modulation can lead to a variety of behaviours, making decentralised control more modular.
 
