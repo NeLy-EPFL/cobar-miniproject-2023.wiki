@@ -29,6 +29,7 @@ Through further experiments on crayfish and stick insects, [H.Cruse](https://www
 - Posterior leg aims at the same foothold as anterior legs (following)
 - Stance is slowed down upon increased load
 - When a leg steps on another readjustment is enforced. 
+
 H. Cruse was able to build a robust controller called [Walknet](https://link.springer.com/article/10.1007/s00422-013-0563-5) based on these rules. As long as the sensory signals used to retrieve the state of the leg are not processed centrally, this is a very good example of decentralized control.
 
 <p align="center">
