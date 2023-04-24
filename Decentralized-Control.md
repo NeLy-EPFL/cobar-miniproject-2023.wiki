@@ -147,3 +147,9 @@ As seen in the previous examples, the concept of centralization is not as straig
 - Might be slower
 - Might be harder to implement
 - Might be less coherent
+
+# Tutorial on Decentralised Control for Locomotion
+
+In this tutorial, you will learn how to use a decentralised controller to generate locomotion on flat terrain. The tutorial will provide you with a solid understanding of the basic principles of decentralised control and how it can be used to achieve robust and adaptable locomotion.
+
+Your ultimate goal will be to build a more advanced decentralised controller that can navigate complex terrain.
