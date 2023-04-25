@@ -18,10 +18,10 @@ Evolution has driven the emergence of different locomotor strategies across spec
 "[*Carausius morosus*](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/carausius-morosus) has evolved to walk in complex, unpredictable environments including the branches of vegetation. This requires precise leg placement at a rather slow speed [A.Ayali et al](https://www.sciencedirect.com/science/article/pii/S2214574515001194?casa_token=eAyaEt2syeEAAAAA:0pvpXSf-DDiSDOfFoIdo9-roJJRgdlAgqFfbI2XO3FEQv2IXKtN7U-LmUCAxW9_xKYvga-gts6w)".
 
 
-Evidence for independent leg stepping modules has been identified through experiments on the stick insect. For example, when one leg of the insect is coupled to a slower treadmill than the other five legs, it has been observed that the stepping rhythm can be different across legs. Whether the leg was oscillating at a high or low frequency, it remained coordinated with the others as reported by [Bässler et al](https://www.sciencedirect.com/science/article/pii/S016501739800006X?via%3Dihub). Results of this experiment are presented in Figure 1. 
+Evidence for independent leg stepping modules has been identified through experiments on the stick insect. For example, when one leg of the insect is coupled to a slower treadmill than the other five legs, it has been observed that the stepping rhythm can be different across legs. Notably, although this uncoupled leg could be oscillating at a higher or lower frequency, it maintained some coordination with the other legs: [Bässler et al](https://www.sciencedirect.com/science/article/pii/S016501739800006X?via%3Dihub)(see Figure 1). 
 
 
-Through further experiments on crayfish and stick insects, [H.Cruse](https://www.sciencedirect.com/science/article/pii/016622369090057H) hypothesized that stick insect locomotion could be emerging from six separate leg controllers. Through a set of six rules, applied to the neighbouring legs, the arthropods could coordinate their stepping pattern and generate forward locomotion. These rules are the subject of this week's tutorial. The rules directed toward the coupled legs are as follows: 
+Additional experiments on crayfish and stick insects, [H.Cruse](https://www.sciencedirect.com/science/article/pii/016622369090057H) hypothesized that decentralized locomotion could emerge from six partially independent leg controllers. Specifically, using a set of six rules applied to neighboring legs, arthropods might coordinate their stepping pattern to generate forward locomotion. **These rules are the subject of this week's tutorial**. The rules are as follows:
 - Lift off is suppressed when one leg is in swing
 - Step initiation is favoured upon leg touchdown
 - Step initiation is enforced when reaching the end of the stance
@@ -29,7 +29,8 @@ Through further experiments on crayfish and stick insects, [H.Cruse](https://www
 - Stance is slowed down upon increased load
 - When a leg steps on another readjustment is enforced. 
 
-H. Cruse was able to build a robust controller called [Walknet](https://link.springer.com/article/10.1007/s00422-013-0563-5) based on these rules. As long as the sensory signals used to retrieve the state of the leg are not processed centrally, this is a very good example of decentralized control.
+The investigators were able to build a robust controller using these rules ([Walknet](https://link.springer.com/article/10.1007/s00422-013-0563-5)). Thus, in principle sensory signals used to retrieve the state of the leg can give rise to effective decentralized control. However, for the animal, it remains unclear if this information is processed centrally (i.e., more centralized than expected).
+
 
 <p align="center">
 <img align="center" width="300" src="https://ars.els-cdn.com/content/image/1-s2.0-S016501739800006X-gr2.gif">
@@ -37,33 +38,28 @@ H. Cruse was able to build a robust controller called [Walknet](https://link.spr
 </p>
 
 ### Cockroach locomotion
-"The [American cockroach](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/cockroach), [*Periplaneta americana*](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/periplaneta-americana), is adept at rapid running on planar surfaces (the floor of the tropical rainforest or that of your kitchen), regardless of details of the terrain [A. Ayali et al.](https://www.sciencedirect.com/science/article/pii/S2214574515001194?casa_token=eAyaEt2syeEAAAAA:0pvpXSf-DDiSDOfFoIdo9-roJJRgdlAgqFfbI2XO3FEQv2IXKtN7U-LmUCAxW9_xKYvga-gts6w)". 
+By contrast with the stick insect. It is thought that rapid walking in cockroaches requires more centralized control: "The [American cockroach](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/cockroach), [*Periplaneta americana*](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/periplaneta-americana), is adept at rapid running on planar surfaces (the floor of the tropical rainforest or that of your kitchen), regardless of details of the terrain [A. Ayali et al.](https://www.sciencedirect.com/science/article/pii/S2214574515001194?casa_token=eAyaEt2syeEAAAAA:0pvpXSf-DDiSDOfFoIdo9-roJJRgdlAgqFfbI2XO3FEQv2IXKtN7U-LmUCAxW9_xKYvga-gts6w)". 
 
 
-The cockroach's preferred gait is the double tripod, which can be generated by central pattern generators (CPGs) (see next week's [course](https://github.com/NeLy-EPFL/cobar-miniproject-2023/wiki/Central-Pattern-Generators)). Although some level of reflex-like mechanisms can modulate the magnitude of muscle contractions, the locomotion primarily relies on feedforward mechanisms. Simple delay calculation in the sensory and muscle response is inconsistent with the short-latency response required at high locomotor velocities (up to 20 cm/s) [Sponberg et al.](https://scholar.google.com/scholar_lookup?&title=Neuromechanical%20response%20of%20musculo-skeletal%20structures%20in%20cockroaches%20during%20rapid%20running%20on%20rough%20terrain&journal=J.%20Exp.%20Biol.&doi=10.1242%2Fjeb.012385&volume=211&pages=433-446&publication_year=2008&author=Sponberg%2CS&author=Full%2CRJ). Therefore, it is likely that the mechanisms for cockroach locomotion are tightly coupled CPGs, leading to fast locomotion. Tight global coupling of oscillators is an example of centralised control.
+Like most insects, the cockroach's preferred fastest gait is the tripod gait. In principle, this can be generated using central pattern generators (CPGs) (see next week's [tutorial](https://github.com/NeLy-EPFL/cobar-miniproject-2023/wiki/Central-Pattern-Generators)) which are considered feedforward (rather than decentralized or rule-based). Strong evidence for this is derived by performing a simple calculation of the delay in sensory feedback and muscle responses. At high locomotor velocities (up to 20 cm/s) these are too slow to mediate a decentralized / rule-based control [Sponberg et al.](https://scholar.google.com/scholar_lookup?&title=Neuromechanical%20response%20of%20musculo-skeletal%20structures%20in%20cockroaches%20during%20rapid%20running%20on%20rough%20terrain&journal=J.%20Exp.%20Biol.&doi=10.1242%2Fjeb.012385&volume=211&pages=433-446&publication_year=2008&author=Sponberg%2CS&author=Full%2CRJ).
 
-### Thoughts on Human Locomotion
+## Advantages and disadvantages of decentralized (versus centralized) control:
 
-If one were to hypothesise about the degree of centrality in human locomotion, one would likely conclude that it is centralised to some extent. Pyramidal tract neurons linking the motor cortex to motor neurons in only a few synapses can provide this central input. Additionally, in multiple sclerosis or lesions, which affect these pyramidal tract neurons, locomotion is highly impacted, indicating a high influence of the brain in locomotion. 
+Example advantages:
+- Robustness/Redundancy: Decentralized control makes the system more robust against failure of a single component.
+- Adaptability/Flexibility: Each component can adapt to local constraints (e.g., one leg is stepping on slippery terrain).
+- Modularity: Decentralized control makes it easy to add additional components to a control system without modifying other components.
+
+Example disadvantages:
+- Slower: Decentralized control might be slower due to increased computational overhead.
+- Harder to implement: Decentralized control might be harder to implement than centralized control due to the increased complexity of the system and the need for coordination between components.
 
 
-However, reflex arcs, as well as motor neuron pools (sets of interneurons pre-processing pyramidal tract information), are in theory the perfect substrate for decentralized control. Local interactions are important in maintaining balance in response to unexpected perturbations but are often downregulated after injuries to the central nervous system. Considering the importance of the descending commands, human locomotion is often thought of as a centralized mechanism.
-
-## Decentralized Control in Robots
-
-### Passive Walker
-[Passive walkers](https://users.dimi.uniud.it/~antonio.dangelo/Robotica/2019/helper/leggedRobot/McGeer-Passive_dynamic_walking.pdf) are robots that do not have active actuation. When placed on a downhill slope, the influence of gravity causes them to fall, resulting in forward locomotion. In [more recent robots](https://www.science.org/doi/10.1126/science.1107799#FIG1), a small amount of actuation can replace the downhill slope, enabling the robot to walk on flat terrain. Mechanical coupling is considered a centralizing mechanism.
-
-<p align="center">
-<img align="center" width="500" src="https://www.science.org/cms/10.1126/science.1107799/asset/b21cfbba-d180-40d9-8eb6-547659f86084/assets/graphic/307_1082_f1.jpeg">
-<br><b>Figure 2 - A set of passive walkers</b>
-</p>
-
-### Swarm of robots
-In [swarm robotics](https://link.springer.com/article/10.1007/s11721-012-0075-2) (and as seen during the course), complex collective behaviours can emerge from a set of local rules. In this case, individual robots have no information about the global state of the swarm but can sense the local state of the swarm. Based on this local information, the robot can determine its future action. At the global level, this leads to a set of individual actions that appear to be cooperative in order to accomplish a given task. Swarm robotics is an example of a decentralized principle.
+## Additional context for decentralized versus centralized control
+As described above, rule-based (decentralized) control was effective in generating locomotion in Walknet, a biologically-inspired simulated insect. Thus, we will be focusing on those rules for the mini-project. Nevertheless, the exploration of decentralized control extends beyond locomotor control. **The following section can inform your understanding of decentralization versus centralization globally. However, they extend beyond today's tutorial.**
 
 ### Coupled oscillators
-Coupled oscillators are characterized by their intrinsic frequency and coupling strengths. Viewing coupled oscillators from a centralization perspective is interesting. Their position on the centralized/decentralized spectrum depends on the strength of the coupling. In cases where the coupling is weak and local, they can be considered as a more decentralized architecture. In cases where the coupling is strong and global, they are considered to be a centralized system. The transition from one to another can be described as the moment when global influences outweigh local influences.
+Coupled oscillators are characterized by their intrinsic frequency and coupling strengths. Viewing coupled oscillators from a centralization perspective is interesting. Their position on the centralized/decentralized spectrum depends on the strength of the coupling. In cases where the coupling is weak and local, they can be considered as a more decentralized architecture. In cases where the coupling is strong and global, they are considered to be a centralized system. The transition from one to another can be described as the moment when global influences outweigh local influences. This consideration is further elaborated on in the optional paper and in the following section.
 
 ## Concept and formalism
 
@@ -83,23 +79,8 @@ To determine whether a system is decentralized, one should ask the question, "Kn
   <br><b>Fig.3 - Centralized and Decentralized Architecture and Centralization Metric</b>
 </p>
 
-## Advantages of decentralised control:
+# Tutorial on Decentralized Control for Locomotion
 
-- Robustness/Redundancy: Decentralised control provides redundancy, which makes the system more robust against alteration of a single component.
-- Adaptability/Flexibility: Each component can adapt to accommodate difficult situations, making decentralised control more adaptable and flexible.
-- Scalability: Decentralized control allows for greater flexibility in system design and operation because it allows for local adaptation to changing environmental conditions or task demands. This makes it particularly useful for complex systems that operate in dynamic environments.
-- Relief of the central system: Decentralised controllers are only subject to modulation by the centralised system and thus spare some resources and tasks from the central system, which provides relief to the central system.
-- Modularity: Multiple locations of modulation can lead to a variety of behaviours, making decentralised control more modular.
+In this tutorial, you will learn how to use a decentralized controller to generate locomotion over flat terrain. The tutorial will provide you with a solid understanding of the basic principles of decentralized control and how it can be used to achieve robust and flexible locomotion.
 
-## Disadvantages of decentralised control:
-
-- Slower: Decentralised control might be slower than centralised control due to the increased communication overhead and computation time required to make decisions.
-- Harder to implement: Decentralised control might be harder to implement than centralised control due to the increased complexity of the system and the need for coordination between components.
-- Less coordinated: Decentralised control might be less coordinated than centralised control due to the lack of a central decision maker.
-- No global optimisation: Decentralised control does not provide global optimization, which might result in suboptimal performance compared to centralised control.
-
-# Tutorial on Decentralised Control for Locomotion
-
-In this tutorial, you will learn how to use a decentralised controller to generate locomotion on flat terrain. The tutorial will provide you with a solid understanding of the basic principles of decentralised control and how it can be used to achieve robust and adaptable locomotion.
-
-Your ultimate goal will be to build a more advanced decentralised controller that can navigate complex terrain.
+Your ultimate goal will be to build a more advanced decentralized controller that can navigate over complex terrain.
