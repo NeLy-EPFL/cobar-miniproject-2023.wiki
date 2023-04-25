@@ -22,12 +22,10 @@ Evidence for independent leg stepping modules has been identified through experi
 
 
 Additional experiments on crayfish and stick insects, [H.Cruse](https://www.sciencedirect.com/science/article/pii/016622369090057H) hypothesized that decentralized locomotion could emerge from six partially independent leg controllers. Specifically, using a set of six rules applied to neighboring legs, arthropods might coordinate their stepping pattern to generate forward locomotion. **These rules are the subject of this week's tutorial**. The rules are as follows:
-- Lift off is suppressed when one leg is in swing
-- Step initiation is favoured upon leg touchdown
-- Step initiation is enforced when reaching the end of the stance
-- Posterior leg aims at the same foothold as anterior legs (following)
-- Stance is slowed down upon increased load
-- When a leg steps on another readjustment is enforced. 
+<p align="center">
+<img align="center" width="700" src="https://github.com/NeLy-EPFL/flygym/blob/decentralized_ctrl/doc/source/_static/cruse_rules.png">
+<br><b>Example of rule based controller</b>
+</p>
 
 The investigators were able to build a robust controller using these rules ([Walknet](https://link.springer.com/article/10.1007/s00422-013-0563-5)). Thus, in principle sensory signals used to retrieve the state of the leg can give rise to effective decentralized control. However, for the animal, it remains unclear if this information is processed centrally (i.e., more centralized than expected).
 
