@@ -2,24 +2,23 @@ This week, we will learn how a simple biologically inspired controller can suppo
 
 ## Required reading
 [Cruse](https://moodle.epfl.ch/pluginfile.php/2323895/course/section/241288/cruse-insect_walking.pdf) et al (2007) "Insect walking is based on a decentralized architecture revealing a simple and robust controller"
-Main resource for this Introduction:
 
-## Recommended reading
+## Recommended optional reading
 [Neveln](https://www.nature.com/articles/s41467-019-11613-y) et al (2019) "Information-based centralization of locomotion in animals and robots." Nature Communications
 
-# Introduction to decentralised control
+# Introduction to decentralized control
 
-To approach the complex subject of decentralized vs centralized control, we will go through a series of examples and define their level of centralization/decentralization. In the end, we will review the concept through an interesting formalism taken from information theory.
+Here we define 'decentralized control' as that taking coordinated using local information like limb position (e.g., stance versus swing) and limb sensory feedback. To illustrate this concept, we will present a series of examples. Lastly, to give some future perspectives, we will touch upon how this concept of decentralized control can be mathematically formalized using information theory.
 
-## Decentralized control in biological agents
+## Decentralized control in animals
 
-Throughout evolution, vertebrates and invertebrates have been selected for different strategies for locomotion. Depending on the terrain, behavior, and appendices of the organism, decentralized or centralized approaches were favored.
+Evolution has driven the emergence of different locomotor strategies across species. It has been hypothesized that the degree to which an animal uses decentralized (versus centralized, CPG-based) control depends on its ecological terrain, behavioral characertistics (e.g., speed), and limb morphology. Two exemplars in insects are stick insects (likely more decentralized) versus cockroaches (likely more centralized).
 
-### Stick insect locomotion and Cruse rules
-"[*Carausius morosus*](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/carausius-morosus) has adapted for walking in complex, unpredictable environments, with emphasis on precise leg placement rather than speed [A.Ayali et al](https://www.sciencedirect.com/science/article/pii/S2214574515001194?casa_token=eAyaEt2syeEAAAAA:0pvpXSf-DDiSDOfFoIdo9-roJJRgdlAgqFfbI2XO3FEQv2IXKtN7U-LmUCAxW9_xKYvga-gts6w)".
+### Stick insect locomotion and rule-based control
+"[*Carausius morosus*](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/carausius-morosus) has evolved to walk in complex, unpredictable environments including the branches of vegetation. This requires precise leg placement at a rather slow speed [A.Ayali et al](https://www.sciencedirect.com/science/article/pii/S2214574515001194?casa_token=eAyaEt2syeEAAAAA:0pvpXSf-DDiSDOfFoIdo9-roJJRgdlAgqFfbI2XO3FEQv2IXKtN7U-LmUCAxW9_xKYvga-gts6w)".
 
 
-Evidences of independent stepping modules exist in the stick insect. Early experiments were conducted on one leg of the insect, coupled to a slower treadmill than the five other legs, which showed that the stepping rhythm could be different in different legs. Whether the leg was oscillating at higher or lower frequencies, it remained coordinated with the others as reported by [Bässler et al](https://www.sciencedirect.com/science/article/pii/S016501739800006X?via%3Dihub). Results of this experiment are presented in Figure 1. 
+Evidence for independent leg stepping modules has been identified through experiments on the stick insect. For example, when one leg of the insect is coupled to a slower treadmill than the other five legs, it has been observed that the stepping rhythm can be different across legs. Whether the leg was oscillating at a high or low frequency, it remained coordinated with the others as reported by [Bässler et al](https://www.sciencedirect.com/science/article/pii/S016501739800006X?via%3Dihub). Results of this experiment are presented in Figure 1. 
 
 
 Through further experiments on crayfish and stick insects, [H.Cruse](https://www.sciencedirect.com/science/article/pii/016622369090057H) hypothesized that stick insect locomotion could be emerging from six separate leg controllers. Through a set of six rules, applied to the neighbouring legs, the arthropods could coordinate their stepping pattern and generate forward locomotion. These rules are the subject of this week's tutorial. The rules directed toward the coupled legs are as follows: 
