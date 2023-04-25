@@ -82,3 +82,13 @@ To determine whether a system is decentralized, one should ask the question, "Kn
 In this tutorial, you will learn how to use a decentralized controller to generate locomotion over flat terrain. The tutorial will provide you with a solid understanding of the basic principles of decentralized control and how it can be used to achieve robust and flexible locomotion.
 
 Your ultimate goal will be to build a more advanced decentralized controller that can navigate over complex terrain.
+
+Tutorial: decentralized control over basic terrain  
+<a target="_blank" href="https://colab.research.google.com/github/NeLy-EPFL/flygym/blob/main/notebooks/mujoco_decentralized_ctrl_basic.ipynb">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
+</a>
+
+Your task: decentralized control over complex terrain  
+<a target="_blank" href="https://colab.research.google.com/github/NeLy-EPFL/flygym/blob/main/notebooks/mujoco_decentralized_ctrl_complex_terrain.ipynb">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
+</a>
