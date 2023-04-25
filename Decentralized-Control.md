@@ -11,7 +11,7 @@ Main resource for this Introduction:
 
 To approach the complex subject of decentralized vs centralized control, we will go through a series of examples and define their level of centralization/decentralization. In the end, we will review the concept through an interesting formalism taken from information theory.
 
-## Centralized/Decentralized control in biological agents
+## Decentralized control in biological agents
 
 Throughout evolution, vertebrates and invertebrates have been selected for different strategies for locomotion. Depending on the terrain, behavior, and appendices of the organism, decentralized or centralized approaches were favored.
 
@@ -50,7 +50,7 @@ If one were to hypothesise about the degree of centrality in human locomotion, o
 
 However, reflex arcs, as well as motor neuron pools (sets of interneurons pre-processing pyramidal tract information), are in theory the perfect substrate for decentralized control. Local interactions are important in maintaining balance in response to unexpected perturbations but are often downregulated after injuries to the central nervous system. Considering the importance of the descending commands, human locomotion is often thought of as a centralized mechanism.
 
-## Centralized/Decentralized Control in Robots
+## Decentralized Control in Robots
 
 ### Passive Walker
 [Passive walkers](https://users.dimi.uniud.it/~antonio.dangelo/Robotica/2019/helper/leggedRobot/McGeer-Passive_dynamic_walking.pdf) are robots that do not have active actuation. When placed on a downhill slope, the influence of gravity causes them to fall, resulting in forward locomotion. In [more recent robots](https://www.science.org/doi/10.1126/science.1107799#FIG1), a small amount of actuation can replace the downhill slope, enabling the robot to walk on flat terrain. Mechanical coupling is considered a centralizing mechanism.
