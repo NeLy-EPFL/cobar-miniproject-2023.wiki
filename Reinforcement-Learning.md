@@ -13,3 +13,13 @@ This syntax can also be used to install any other library that you may wish to u
 
 On Google Colab, you can connect to an instance with a GPU. This can significantly accelerate your training process. To do so, go to the "Runtime" menu, select "Change runtime type", select "GPU" in the pop-up window, then click "Save":
 <img width="750" alt="image" src="https://user-images.githubusercontent.com/23410765/227914967-55dccdce-e041-480e-9544-00f33d1df1e0.png">
+
+## External resources
+
+We strongly encourage you to go through the documentation of [Stable Baselines 3](https://stable-baselines3.readthedocs.io/en/master/), especially its [examples](https://stable-baselines3.readthedocs.io/en/master/guide/examples.html).
+
+## Tutorials
+
+<a target="_blank" href="https://colab.research.google.com/github/NeLy-EPFL/flygym/blob/main/notebooks/reinforcement_learning.ipynb">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
+</a>
