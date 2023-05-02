@@ -37,4 +37,9 @@ One numerical application of the concept of CPGs in _Drosophila_ has been in the
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/90772138/229788353-8c00bae9-d7b7-4ccd-912b-6315d98ea13a.png">
 
+# Tutorial on CPGs:
+
+<a target="_blank" href="https://colab.research.google.com/github/NeLy-EPFL/flygym/blob/main/notebooks/mujoco_CPG_control.ipynb">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
+</a>
 
