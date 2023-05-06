@@ -20,7 +20,6 @@ On Google Colab, you can connect to an instance with a GPU. This can significant
 - For implementing your own Gym environment wrapping the underlying NeuroMechFly simulation, we refer you to the [Gym documentation](https://gymnasium.farama.org/), particularly the [specification on the environment](https://gymnasium.farama.org/api/env/) and the page on [implementing your own environments](https://gymnasium.farama.org/tutorials/gymnasium_basics/environment_creation/).
 - For a general introduction to reinforcement learning with Gym and PyTorch, we refer you to this external tutorial titled [Introduction to Reinforcement Learning (RL) in PyTorch](https://medium.com/analytics-vidhya/introduction-to-reinforcement-learning-rl-in-pytorch-c0862989cc0e) by Harsh Panchal.
 
-For a general 
 
 ## Tutorials
 
