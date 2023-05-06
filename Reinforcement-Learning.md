@@ -27,3 +27,5 @@ For a general
 <a target="_blank" href="https://colab.research.google.com/github/NeLy-EPFL/flygym/blob/main/notebooks/reinforcement_learning.ipynb">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
 </a>
+
+(partly based on [this tutorial](https://github.com/araffin/rl-tutorial-jnrr19/blob/sb3/1_getting_started.ipynb))
