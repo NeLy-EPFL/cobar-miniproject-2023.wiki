@@ -24,6 +24,7 @@ Welcome to the wiki for the miniproject! You will find all the information about
 - Report and presentation
   - [[Questions to address]]
   - [[Guidelines on written report and presentation]]
+  - [[Code submission instructions]]
 - Deadlines:
   - The written report is due on 23.05.2023 at 23:59.
   - The code is due on 29.05.2023 at 23:59. You must submit scripts/notebooks for each of the four controller (decentralized, centralized, RL controller, hybrid controller) as separate files, and your code must be reproducible (we must be able to run your code as-is with Python 3.8 or 3.9).
