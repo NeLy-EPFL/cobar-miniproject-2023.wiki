@@ -21,7 +21,7 @@ Welcome to the wiki for the miniproject! You will find all the information about
   - Week 13: Finalize report and prepare presentations (23 May)
   - Week 14: Project presentations (30 May)
 - [TA presentation slides](https://github.com/NeLy-EPFL/cobar-miniproject-2023/tree/main/Presentations)
-- Report and presentation
+- Report, presentation, and code submission
   - [[Questions to address]]
   - [[Guidelines on written report and presentation]]
   - [[Code submission instructions]]
