@@ -84,9 +84,9 @@ For this mini-project, we’d like to delve deeper into hands-on work, explorato
     1. What kind of neural network did you use?
     2. What are the inputs and outputs?
     3. In what ways is your neural network biologically realistic or unrealistic?
-3. Degrees of freedom (DoFs)
-    1. How many DoFs did you actuate?
-    2. Discuss the effectiveness of RL-based optimization with different (i.e., smaller or larger) numbers of DoFs
+3. Actuation of the model by RL
+    1. Does your artificial neural network control the joint DoFs directly? If not, what are the outputs of your neural network, and how are they converted to joint DoFs angles?
+    2. Discuss how the formulation of the task (i.e., what the artificial neural network predicts) impacts the effectiveness of RL-based methods.
 4. Parameters and hyperparameters
     1. Which parameters or hyperparameters did you have to tune manually?
     2. Which configuration of these (hyper)parameters worked?
