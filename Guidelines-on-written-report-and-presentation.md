@@ -1,5 +1,5 @@
 # Guidelines on the written report
-**Due date: 23.05.2023 at 23:59**
+**Due date: ~~23.05.2023 at 23:59~~ 29.05.2023 at 23:59**
 
 ## Overview
 For your mini-project, our goal is to give you some hands-on experience delving into the unknown, and help train you to think like a scientist (e.g., justify your approach, understand the purpose of ‘control’ experiments, work in a team, draw conclusions that are supported by the data, clearly present your work). 
