@@ -1,8 +1,8 @@
-# BIOENG-456 COBAR Miniproject: How do insects walk?
+# BIOENG-456 COBAR Exercises and Mini-project
 
-Welcome to the wiki for the miniproject! You will find all the information about the project here. **Note that the "Week-by-week activities" wiki pages will be updated as we progress through the miniproject.**
+Welcome to the wiki for NeuroMechFly in the course BIOENG-456!
 - [[Introduction]]
-- Practical tutorials
+- Week 1: Installation and practical tutorials
   - [Overview of the NeuroMechFly model](https://nely-epfl.github.io/flygym/neuromechfly.html)
   - [Installing the FlyGym environment](https://nely-epfl.github.io/flygym/installation.html)
     - For our course, it should be sufficient to [develop with Google Colab](https://nely-epfl.github.io/flygym/installation.html#google-colab-for-mujoco-version).
@@ -11,15 +11,20 @@ Welcome to the wiki for the miniproject! You will find all the information about
   - [Specifics with the MuJoCo version](https://nely-epfl.github.io/flygym/environments/mujoco.html), including tutorial notebooks on that page
   - [[Troubleshooting]]
 - Week-by-week activities
-  - Week 7: Miniproject introduction (4 Apr) — walk-through of the introduction and tutorials above
-  - _(Spring break)_
-  - _(Week 8: Midterm exam)_ (18 Apr)
-  - Week 9: Getting started, with tutorial on [[Decentralized Control]] (25 Apr)
-  - Week 10: Working on project, with tutorial on [[Central Pattern Generators]] and [[Reinforcement Learning]] (2 May)
-  - Week 11: Working on project, build your own hybrid controller (9 May)
-  - Week 12: Working on project, start preparing written report (16 May)
-  - Week 13: Finalize report and prepare presentations (23 May)
-  - Week 14: Project presentations (30 May)
+  - Week 1: Exercise to install NeuroMechFly and explore behavioral cloning
+  - Week 2: Exercise on Embodiment using [[Central Pattern Generators]]
+  - Week 3: Exercise on Taxis using olfaction and descending control
+  - Week 4: Exercise on Neural Networks using vision
+  - Week 5: Exercise on Internal States and Hierarchical Control using grooming
+  - Week 6: Exercise on Path Integration; Introduction to Miniproject
+  - Easter holiday
+  - (Week 7: midterm exam)
+  - Week 8: Miniproject started
+  - Week 10: Work on project
+  - Week 11: Work on project
+  - Week 12: Work on project
+  - Week 13: Finalize report and prepare presentations
+  - Week 14: Project presentations
 - [TA presentation slides](https://github.com/NeLy-EPFL/cobar-miniproject-2023/tree/main/Presentations)
 - Report, presentation, and code submission
   - [[Questions to address]]
