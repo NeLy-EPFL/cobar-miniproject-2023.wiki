@@ -25,13 +25,13 @@ Welcome to the wiki for NeuroMechFly in the course BIOENG-456!
   - Week 12: Work on project
   - Week 13: Finalize report and prepare presentations
   - Week 14: Project presentations
-- [TA presentation slides](https://github.com/NeLy-EPFL/cobar-miniproject-2023/tree/main/Presentations)
+<!---  - [TA presentation slides](https://github.com/NeLy-EPFL/cobar-miniproject-2023/tree/main/Presentations) --->
 - Report, presentation, and code submission
-  - [[Questions to address]]
+  <!---  - [[Questions to address]] --->
   - [[Guidelines on written report and presentation]]
   - [[Code submission instructions]]
 - Deadlines:
-  - The written report is due on ~~23.05.2023 at 23:59~~ 29.05.2023 at 23:59.
-  - The code is due on 29.05.2023 at 23:59. You must submit scripts/notebooks for each of the four controller (decentralized, centralized, RL controller, hybrid controller) as separate files, and your code must be reproducible (we must be able to run your code as-is with Python 3.8 or 3.9).
-  - The presentation will take place on 30.05.2023 in the class.
-  - The presentation slides must be uploaded by 30.05.2023 at 23:59.
+  - The written report is due on 27.05.2024 at 23:59.
+  - The code is due on 27.05.2024 at 23:59. You must submit scripts/notebooks and your code must be reproducible (we must be able to run your code as-is with Python 3.8 or 3.9).
+  - The presentation slides must be uploaded by 27.05.2024 at 23:59.
+  - The presentation will take place on 28.05.2024 in the class.
